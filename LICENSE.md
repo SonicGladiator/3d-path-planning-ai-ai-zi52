@@ -1,4 +1,4 @@
-# 
+# Instant 3D Path Planning AI extensions. Featuring transfer-learning and real-time-processing — optimized for maximum performance.
 
 
 
